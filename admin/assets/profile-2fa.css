@@ -1,0 +1,9 @@
+/* itsMalicious: two-factor authentication section of the WordPress profile screen. */
+.itsm-2fa-output pre{background:#f6f7f7;padding:10px;border-radius:6px;display:inline-block}
+.itsm-2fa-state{font-weight:600}
+.itsm-2fa-state.is-on,.itsm-2fa-good{color:#00a32a}
+.itsm-2fa-state.is-off,.itsm-2fa-bad{color:#d63638}
+.itsm-2fa-steps{margin-top:10px}
+.itsm-2fa-qr{margin:10px 0}
+.itsm-2fa-secret{font-size:14px;letter-spacing:2px}
+.itsm-2fa-code{max-width:160px}
